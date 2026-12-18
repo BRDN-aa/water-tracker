@@ -1,0 +1,30 @@
+<resources>
+    <style name="AppTitle">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blue_dark</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="InputField">
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="PrimaryButton">
+        <item name="android:background">@drawable/bg_button</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:padding">14dp</item>
+    </style>
+
+    <style name="InfoIcon">
+        <item name="android:background">@drawable/bg_button</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:tint">@color/white</item>
+    </style>
+</resources>

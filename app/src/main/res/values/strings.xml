@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Трекер воды</string>
+    <string name="title_water_tracker">Трекер потребления воды</string>
+    <string name="welcome">Добро пожаловать!</string>
+
+    <string name="hint_first_name">Имя</string>
+    <string name="hint_last_name">Фамилия</string>
+    <string name="hint_age">Возраст</string>
+    <string name="hint_height">Рост (см)</string>
+    <string name="hint_weight">Вес (кг)</string>
+
+    <string name="gender_male">Мужской</string>
+    <string name="gender_female">Женский</string>
+
+    <string name="btn_continue">Продолжить</string>
+    <string name="btn_back">Назад</string>
+    <string name="btn_exit_profile">Выйти</string>
+
+    <string name="label_gender">Пол</string>
+    <string name="norm_placeholder">—</string>
+    <string name="goal_placeholder">0 мл / 2000 мл</string>
+    <string name="glass_hint">Один стакан = 250 мл. Нажмите на стакан, чтобы добавить воду.</string>
+
+    <string name="goal_reached">🎉 Цель достигнута! Отличная работа!</string>
+    <string name="goal_keep_going">Вы можете продолжать добавлять стаканы.</string>
+
+    <string name="author_title">Об авторе</string>
+    <string name="author_text">Индивидуальный проект на тему «Трекер потребления воды» по дисциплине «МДК.01.03. Разработка мобильных приложений». Проект подготовил студент Санду Николь Денисовна группы 408-ИС-23. Руководитель проекта Кусков Федор Витальевич.</string>
+
+    <string name="profile_title">Профиль пользователя</string>
+    <string name="cd_info">Информация об авторе</string>
+    <string name="cd_profile">Профиль</string>
+    <string name="cd_glass">Стакан воды</string>
+
+    <string name="error_fill_fields">Пожалуйста, заполните все поля корректно</string>
+</resources>
